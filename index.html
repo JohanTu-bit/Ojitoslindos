@@ -8,7 +8,7 @@
   <meta name="description" content="Un detalle hecho con cuidado.">
   <meta property="og:title" content="Un detalle">
   <meta property="og:description" content="Hecho con cuidado, solo para ti.">
-  <title>Un detalle</title>
+  <title>Para usted, señorita</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,9 +17,10 @@
 </head>
 <body>
 
-  <main class="page" id="page">
-
-    <button class="cup" id="cup" type="button" aria-pressed="false" aria-label="Reproducir canción">
+<main class="page" id="page">
+<section class="hero" id="inicio">
+<header class="personal">Fernanda, esto es para usted. <span>✧</span></header>
+<div class="hero-grid"><div class="record"><div class="halo" aria-hidden="true"></div>    <button class="cup" id="cup" type="button" aria-pressed="false" aria-label="Reproducir canción">
       <span class="cup__saucer"></span>
       <span class="cup__bean cup__bean--one"></span>
       <span class="cup__bean cup__bean--two"></span>
@@ -32,19 +33,17 @@
     </button>
     <p class="hint" id="hint" aria-live="polite"></p>
 
-    <h1 class="title">Mi café favorito es el de tus <em>ojos</em></h1>
-
-    <div class="message">
-      <p>Tú eres la experta en el tema; yo solo un aficionado que sabe admirar lo que es único.</p>
-      <p class="message__soft">Esto es solo un detalle, hecho con cuidado, para que hoy te sientas tan bonita como te ves.</p>
-    </div>
-
-    <p class="invitation">Si algún día te provoca un café, me dices. Solo si tú quieres.</p>
-
-    <a class="reply" id="reply" href="#" target="_blank" rel="noopener" hidden>Decirme algo</a>
-
-  </main>
-
-  <script src="js/main.js"></script>
-</body>
-</html>
+</div><div class="intro-copy"><span class="eyebrow">Se me ocurrió algo…</span><h1>Mi color favorito<br>es el <em>café.</em></h1><p>Y no precisamente por la bebida.</p><span class="aside">Sí, señorita. Hablo de usted.</span></div></div>
+<a class="next" href="#descubrir">Espere, todavía no he terminado <span>↓</span></a>
+</section>
+<section class="discover" id="descubrir">
+<div class="section-head"><h2>Hay algo de usted que <em>me intriga.</em></h2><p>Le escondí unas cositas aquí. Toque la que más curiosidad le dé.</p></div>
+<div class="cards" role="group" aria-label="Detalles por descubrir">
+<button class="card" data-note="0"><img src="assets/foto_02.jpg" alt="" ><span class="card-title">Lo evidente <b>↗</b></span></button>
+<button class="card" data-note="1"><img src="assets/foto_03.jpg" alt=""><span class="card-title">Lo interesante <b>↗</b></span></button>
+<button class="card mystery" data-note="2"><span class="orbit" aria-hidden="true">?</span><span class="card-title">Lo desconocido <b>↗</b></span></button>
+</div><div class="end"><button class="last" data-note="3">Una última cosita <span>✦</span></button></div><footer></footer></section>
+<button class="mini-player" id="mini-player" type="button" aria-pressed="false"><span id="mini-icon">▶</span> <span id="mini-text">Escuchar</span></button>
+</main>
+<dialog id="note"><div class="note-art" id="note-art" aria-hidden="true"></div><div class="note-inner"><button id="close" aria-label="Cerrar">×</button><span id="note-index" class="eyebrow"></span><h2 id="note-title"></h2><p id="note-text"></p><button id="continue">Hay algo más →</button></div></dialog>
+<script src="js/main.js"></script></body></html>
