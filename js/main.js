@@ -123,10 +123,10 @@
 
   render(false);
   const notes = [
-    ['Esos ojitos…','Tiene unos ojos demasiado lindos, señorita. Y una sonrisa que tampoco ayuda mucho a disimular lo preciosa que me parece. ¿Cómo hace uno para no quedarse mirándola?'],
-    ['No es solo lo bonita','Me gustan sus ocurrencias, su humor y esa forma suya de hablar de las cosas que le gustan. Hasta cuando me corrige lo del café, jajaja. De lo poquito que conozco de usted, hay algo que me encanta.'],
-    ['Me da curiosidad usted','No sé qué canción escucha cuando está feliz, qué cosas la hacen reír hasta que le duela la barriga o de qué podría hablar durante horas. Y justamente eso me da curiosidad. Me gusta lo que conozco de usted y me gustaría conocer un poquito más.'],
-    ['Una última cosita','No necesitaba una fecha especial. Me dieron ganas de hacerle algo bonito a alguien que me parece muy bonita. Así de sencillo. Aunque, si además logré sonrojarla un poquito… mejor todavía. — Johan']
+    ['Lo evidente','Me parece usted una mujer preciosa. Y aunque podría buscar una manera más sofisticada de decirlo, tampoco tiene mucho sentido disimularlo tanto.'],
+    ['Lo interesante','De lo poquito que conozco de usted, me gusta su manera de ser. Y eso me llama la atención tanto como lo bonita que es.'],
+    ['Lo desconocido','Me da curiosidad conocer a la Fernanda que no cabe en una foto ni en una conversación de vez en cuando. Sus gustos, sus ocurrencias, su manera de ver el mundo. Hay mucho que todavía no sé de usted, y eso me parece interesante.'],
+    ['Una última cosita','No había una ocasión especial. Simplemente se me ocurrió hacerle algo diferente.\n\nSi le saqué una sonrisita, ya valió la pena.']
   ];
   const dialog = document.getElementById('note');
   const seen = new Set();
